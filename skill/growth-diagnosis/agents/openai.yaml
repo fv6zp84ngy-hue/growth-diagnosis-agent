@@ -1,0 +1,4 @@
+interface:
+  display_name: "Growth Diagnosis"
+  short_description: "Diagnose paid growth funnel and DTC economics with auditable CSV analysis"
+  default_prompt: "Use $growth-diagnosis to diagnose paid acquisition performance across platform attribution, web funnel and realized CM3, then rank bounded experiments for human review."

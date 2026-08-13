@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "mapping_version": "meta-v1",
+  "platform": "meta",
+  "fact_type": "ads_performance_daily",
+  "aliases": {
+    "date": ["Day", "Reporting starts"],
+    "account_id": ["Account ID"],
+    "campaign_id": ["Campaign ID"],
+    "campaign_name": ["Campaign name", "Campaign Name"],
+    "ad_group_id": ["Ad set ID"],
+    "ad_group_name": ["Ad set name"],
+    "ad_id": ["Ad ID"],
+    "ad_name": ["Ad name"],
+    "objective": ["Objective"],
+    "currency": ["Currency"],
+    "spend": ["Amount spent", "Amount Spent"],
+    "impressions": ["Impressions"],
+    "reach": ["Reach"],
+    "clicks_all": ["Clicks (all)", "All clicks"],
+    "link_clicks": ["Link clicks"],
+    "landing_page_views": ["Landing page views"],
+    "platform_conversions": ["Purchases", "Website purchases"],
+    "platform_revenue": ["Purchase conversion value", "Purchases conversion value"],
+    "attribution_setting": ["Attribution setting"],
+    "source_exported_at": ["Exported at", "Export date"]
+  },
+  "required_canonical_fields": ["date", "account_id", "campaign_id", "currency", "spend", "impressions", "link_clicks", "attribution_setting"],
+  "forbidden_ambiguous_aliases": [],
+  "unit_hints": {"spend": "currency", "platform_revenue": "currency", "impressions": "count", "link_clicks": "count"},
+  "notes": ["Template maps names and units only; it does not calculate metrics.", "Explicit user mappings take precedence."]
+}

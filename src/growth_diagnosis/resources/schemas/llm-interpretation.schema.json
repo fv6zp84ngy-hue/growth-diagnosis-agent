@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "0.1",
+  "title": "LLMInterpretation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "analysis_id", "executive_explanation", "hypothesis_drafts", "alternative_explanations", "what_not_to_do_rationale", "missing_evidence_questions"],
+  "properties": {
+    "schema_version": {"type": "string", "pattern": "^0\\.1$"},
+    "analysis_id": {"type": "string", "minLength": 1},
+    "executive_explanation": {"type": "string"},
+    "hypothesis_drafts": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["hypothesis_id", "statement", "mechanism", "evidence_ids", "counter_evidence_ids", "disconfirmation_condition", "next_information", "confidence"], "properties": {"hypothesis_id": {"type": "string", "minLength": 1}, "statement": {"type": "string"}, "mechanism": {"type": "string"}, "evidence_ids": {"type": "array", "items": {"type": "string"}}, "counter_evidence_ids": {"type": "array", "items": {"type": "string"}}, "disconfirmation_condition": {"type": "string"}, "next_information": {"type": "array", "items": {"type": "string"}}, "confidence": {"type": "string", "enum": ["high", "medium", "low", "provisional"]}}}},
+    "alternative_explanations": {"type": "array", "items": {"type": "string"}},
+    "what_not_to_do_rationale": {"type": "array", "items": {"type": "string"}},
+    "missing_evidence_questions": {"type": "array", "items": {"type": "string"}}
+  }
+}

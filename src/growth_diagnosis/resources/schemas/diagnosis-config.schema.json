@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "0.1",
+  "title": "Growth Diagnosis configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["config_version", "analysis_id", "data_classification", "reporting_timezone", "reporting_currency", "analysis_period", "comparison_period", "baseline", "attribution", "targets", "economics", "sample_threshold_profile"],
+  "properties": {
+    "config_version": {"type": "string", "pattern": "^0\\.1$"},
+    "analysis_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+    "data_classification": {"type": "string", "enum": ["simulated", "desensitized"]},
+    "reporting_timezone": {"type": "string", "minLength": 1},
+    "reporting_currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "analysis_period": {"type": "object", "additionalProperties": false, "required": ["start", "end"], "properties": {"start": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}, "end": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}}},
+    "comparison_period": {"type": "object", "additionalProperties": false, "required": [], "properties": {"mode": {"type": "string", "enum": ["previous_equal_period"]}, "start": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}, "end": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}}},
+    "baseline": {"type": "object", "additionalProperties": false, "required": ["lookback_days", "weekday_aligned"], "properties": {"lookback_days": {"type": "integer", "minimum": 1}, "weekday_aligned": {"type": "boolean"}}},
+    "attribution": {"type": "object", "additionalProperties": false, "required": ["platform_settings_are_source_of_record", "click_window_days", "view_window_days", "business_ledger_model"], "properties": {"platform_settings_are_source_of_record": {"type": "boolean"}, "click_window_days": {"type": "integer", "minimum": 0}, "view_window_days": {"type": "integer", "minimum": 0}, "business_ledger_model": {"type": "string", "minLength": 1}}},
+    "targets": {"type": "object", "additionalProperties": false, "required": ["target_cpa", "minimum_cm3_margin"], "properties": {"target_cpa": {"type": ["number", "string", "null"]}, "minimum_cm3_margin": {"type": ["number", "string", "null"]}}},
+    "economics": {"type": "object", "additionalProperties": false, "required": ["tax_included_in_gross_revenue", "shipping_revenue_included", "missing_cost_policy"], "properties": {"tax_included_in_gross_revenue": {"type": "boolean"}, "shipping_revenue_included": {"type": "boolean"}, "missing_cost_policy": {"type": "string", "enum": ["return_null"]}}},
+    "sample_threshold_profile": {"type": "string", "minLength": 1},
+    "experiment_policy": {"type": ["object", "null"], "additionalProperties": false, "properties": {"paid_experiment_budget_cap": {"type": ["object", "null"], "additionalProperties": false, "required": ["amount", "currency"], "properties": {"amount": {"type": ["number", "string"]}, "currency": {"type": "string", "pattern": "^[A-Z]{3}$"}}}}},
+    "known_tracking_change": {"type": ["object", "null"], "additionalProperties": false, "required": ["date", "kind", "description"], "properties": {"date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}, "kind": {"type": "string", "enum": ["event_definition", "consent"]}, "description": {"type": "string", "minLength": 1}}}
+  }
+}

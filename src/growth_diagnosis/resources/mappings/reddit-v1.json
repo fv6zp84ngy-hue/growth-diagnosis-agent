@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "mapping_version": "reddit-v1",
+  "platform": "reddit",
+  "fact_type": "ads_performance_daily",
+  "aliases": {
+    "date": ["Date"],
+    "account_id": ["Account ID"],
+    "campaign_id": ["Campaign ID"],
+    "campaign_name": ["Campaign Name"],
+    "ad_group_id": ["Ad Group ID"],
+    "ad_group_name": ["Ad Group Name"],
+    "ad_id": ["Ad ID"],
+    "ad_name": ["Ad Name"],
+    "objective": ["Objective"],
+    "currency": ["Currency"],
+    "spend": ["Spend"],
+    "impressions": ["Impressions"],
+    "reach": [],
+    "clicks_all": [],
+    "link_clicks": [],
+    "landing_page_views": [],
+    "platform_conversions": ["Purchases"],
+    "platform_revenue": ["Purchase Value", "Purchase conversion value"],
+    "attribution_setting": ["Attribution setting"],
+    "source_exported_at": ["Exported at", "Report date"]
+  },
+  "required_canonical_fields": ["date", "account_id", "campaign_id", "currency", "spend", "impressions", "link_clicks", "attribution_setting"],
+  "forbidden_ambiguous_aliases": [{"alias": "Clicks", "candidates": ["clicks_all", "link_clicks"], "reason": "Reddit export does not identify whether Clicks is all clicks or link clicks."}],
+  "unit_hints": {"spend": "currency", "platform_revenue": "currency", "impressions": "count", "link_clicks": "count"},
+  "notes": ["Reddit does not supply a safe default for reach or landing page views in this template.", "Template maps names and units only; it does not calculate metrics."]
+}

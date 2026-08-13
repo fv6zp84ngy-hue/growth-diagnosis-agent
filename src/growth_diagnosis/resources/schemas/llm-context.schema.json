@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "0.1",
+  "title": "LLMContext",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "analysis_id", "data_disclosure", "quality_issues", "metric_observations", "reconciliation", "funnel_stages", "anomalies", "driver_contributions", "candidate_constraints", "evidence_items", "unknowns", "allowed_outputs", "forbidden_outputs"],
+  "properties": {
+    "schema_version": {"type": "string", "pattern": "^0\\.1$"},
+    "analysis_id": {"type": "string", "minLength": 1},
+    "data_disclosure": {"type": "object", "additionalProperties": true},
+    "quality_issues": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "metric_observations": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "reconciliation": {"type": "object", "additionalProperties": true},
+    "funnel_stages": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "anomalies": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "driver_contributions": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "candidate_constraints": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "evidence_items": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "unknowns": {"type": "array", "items": {"type": "string"}},
+    "allowed_outputs": {"type": "array", "items": {"type": "string"}},
+    "forbidden_outputs": {"type": "array", "items": {"type": "string"}}
+  }
+}

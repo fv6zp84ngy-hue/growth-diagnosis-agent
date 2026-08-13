@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "mapping_version": "tiktok-v1",
+  "platform": "tiktok",
+  "fact_type": "ads_performance_daily",
+  "aliases": {
+    "date": ["Date"],
+    "account_id": ["Advertiser ID"],
+    "campaign_id": ["Campaign ID"],
+    "campaign_name": ["Campaign Name"],
+    "ad_group_id": ["Ad group ID"],
+    "ad_group_name": ["Ad group Name"],
+    "ad_id": ["Ad ID"],
+    "ad_name": ["Ad Name"],
+    "objective": ["Objective"],
+    "currency": ["Currency"],
+    "spend": ["Cost"],
+    "impressions": ["Impressions"],
+    "reach": ["Reach"],
+    "clicks_all": ["Clicks (all)"],
+    "link_clicks": ["Clicks (destination)"],
+    "landing_page_views": ["Landing Page View", "Landing page views"],
+    "platform_conversions": ["Complete Payment", "Purchases"],
+    "platform_revenue": ["Complete Payment Value", "Purchase Value"],
+    "attribution_setting": ["Attribution setting"],
+    "source_exported_at": ["Exported at", "Report date"]
+  },
+  "required_canonical_fields": ["date", "account_id", "campaign_id", "currency", "spend", "impressions", "link_clicks", "attribution_setting"],
+  "forbidden_ambiguous_aliases": [{"alias": "Clicks", "candidates": ["clicks_all", "link_clicks"], "reason": "TikTok export may use Clicks for either all or destination clicks."}],
+  "unit_hints": {"spend": "currency", "platform_revenue": "currency", "impressions": "count", "link_clicks": "count"},
+  "notes": ["Template maps names and units only; it does not calculate metrics.", "The bare Clicks alias must be resolved explicitly by the user."]
+}

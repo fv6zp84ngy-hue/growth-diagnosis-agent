@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "0.2",
+  "title": "GoldenReportAssertions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["expected_version", "case_id", "case_signal", "allowed_diagnosis_status", "expected_constraint_domain", "expected_primary_stage_any_of", "expected_hard_boundaries", "expected_disabled_capabilities", "required_claims", "forbidden_claims", "expected_experiment_order"],
+  "properties": {
+    "expected_version": {"type": "string", "const": "0.2"},
+    "case_id": {"type": "string", "minLength": 1},
+    "case_signal": {"type": "string", "minLength": 1},
+    "allowed_diagnosis_status": {"type": "array", "items": {"type": "string", "enum": ["stable", "provisional", "insufficient_evidence"]}},
+    "expected_constraint_domain": {"type": ["string", "null"], "enum": ["growth_funnel", "data_quality", "reconciliation", "economics_input", null]},
+    "expected_constraint_code_any_of": {"type": "array", "items": {"type": "string"}},
+    "expected_primary_stage_any_of": {"type": "array", "items": {"type": "string", "enum": ["delivery", "engagement", "landing", "commerce", "payment", "refund_fulfillment", "economics"]}},
+    "expected_hard_boundaries": {"type": "array", "items": {"type": "string"}},
+    "expected_disabled_capabilities": {"type": "array", "items": {"type": "string"}},
+    "required_claims": {"type": "array", "items": {"type": "string"}},
+    "forbidden_claims": {"type": "array", "items": {"type": "string"}},
+    "expected_experiment_order": {"type": "array", "items": {"type": "string"}}
+  }
+}

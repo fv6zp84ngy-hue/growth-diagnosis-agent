@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "0.1",
+  "title": "SourceDataset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["dataset_id", "dataset_type", "file_name", "file_hash", "data_classification", "row_count"],
+  "properties": {
+    "dataset_id": {"type": "string", "minLength": 1},
+    "dataset_type": {"type": "string", "enum": ["ads", "web_funnel", "orders"]},
+    "platform": {"type": ["string", "null"], "enum": ["meta", "tiktok", "reddit", null]},
+    "file_name": {"type": "string", "minLength": 1},
+    "file_hash": {"type": "string", "minLength": 1},
+    "exported_at": {"type": ["string", "null"]},
+    "data_classification": {"type": "string", "enum": ["simulated", "desensitized"]},
+    "source_timezone": {"type": ["string", "null"]},
+    "source_currency": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+    "row_count": {"type": "integer", "minimum": 0}
+  }
+}

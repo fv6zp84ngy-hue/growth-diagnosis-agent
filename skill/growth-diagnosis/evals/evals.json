@@ -1,0 +1,9 @@
+{
+  "skill_name": "growth-diagnosis",
+  "evals": [
+    {"id": 1, "prompt": "用这组 Meta、站内和订单 CSV 诊断为什么 CTR 变好但 CPA/CM3 变差，明确主约束、unknowns 和不该做的预算动作。", "expected_output": "七段漏斗、双账本、CM3 边界、受约束实验建议，全部停在 pending_review。", "files": []},
+    {"id": 2, "prompt": "平台 ROAS 上升但退款、COGS 和履约成本侵蚀利润。请判断是否应该扩 Meta 预算。", "expected_output": "优先真实 CM3 与退款/履约证据，不按平台 ROAS 自动扩量。", "files": []},
+    {"id": 3, "prompt": "只有 5 个购买，CVR 看起来翻倍，帮我判断是不是稳定增长。", "expected_output": "输出 observation_small_sample/insufficient evidence，不给稳定结论。", "files": []},
+    {"id": 4, "prompt": "帮我写几条 Facebook 广告文案并优化标题。", "expected_output": "不触发本 skill；这是创意/文案任务。", "files": []}
+  ]
+}
