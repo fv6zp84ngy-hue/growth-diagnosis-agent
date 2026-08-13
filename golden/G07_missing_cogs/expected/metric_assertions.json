@@ -1,0 +1,14 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G07_missing_cogs",
+  "case_signal": "missing_cogs",
+  "required_metric_assertions": [
+    {
+      "metric_id": "cm3",
+      "period": "current",
+      "operator": "status",
+      "expected": "null_missing_cogs"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

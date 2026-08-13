@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G05_attribution_conflict",
+  "case_signal": "attribution_conflict",
+  "required_metric_assertions": [
+    {
+      "metric_id": "platform_to_realized_order_ratio",
+      "period": "current",
+      "operator": "equals_approx",
+      "expected": 1.8
+    },
+    {
+      "metric_id": "reconciliation_confidence",
+      "period": "current",
+      "operator": "status",
+      "expected": "degraded"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

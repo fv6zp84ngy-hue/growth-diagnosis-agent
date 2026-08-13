@@ -1,0 +1,35 @@
+{
+  "config_version": "0.1",
+  "analysis_id": "phase0-invalid-period",
+  "data_classification": "simulated",
+  "reporting_timezone": "Asia/Shanghai",
+  "reporting_currency": "USD",
+  "analysis_period": {
+    "start": "2026-08-01",
+    "end": "2026-08-07"
+  },
+  "comparison_period": {
+    "start": "2026-07-20",
+    "end": "2026-07-25"
+  },
+  "baseline": {
+    "lookback_days": 28,
+    "weekday_aligned": true
+  },
+  "attribution": {
+    "platform_settings_are_source_of_record": true,
+    "click_window_days": 7,
+    "view_window_days": 1,
+    "business_ledger_model": "last_non_direct_click"
+  },
+  "targets": {
+    "target_cpa": 35.00,
+    "minimum_cm3_margin": 0.10
+  },
+  "economics": {
+    "tax_included_in_gross_revenue": true,
+    "shipping_revenue_included": false,
+    "missing_cost_policy": "return_null"
+  },
+  "sample_threshold_profile": "dtc_default_v1"
+}

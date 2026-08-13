@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G04_refund_fulfillment_erosion",
+  "case_signal": "refund_fulfillment_erosion",
+  "required_metric_assertions": [
+    {
+      "metric_id": "refund_rate",
+      "period": "current",
+      "operator": "higher_than",
+      "reference": "comparison"
+    },
+    {
+      "metric_id": "fulfillment_cost_per_order",
+      "period": "current",
+      "operator": "higher_than",
+      "reference": "comparison"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

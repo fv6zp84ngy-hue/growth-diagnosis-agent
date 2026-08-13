@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G02_cpa_decomposition",
+  "case_signal": "cpa_decomposition",
+  "required_metric_assertions": [
+    {
+      "metric_id": "cpa",
+      "period": "current",
+      "operator": "higher_than",
+      "reference": "comparison"
+    },
+    {
+      "metric_id": "post_click_driver_share",
+      "period": "current",
+      "operator": "greater_than",
+      "reference": "delivery_driver_share"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

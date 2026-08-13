@@ -1,0 +1,26 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G01_post_click_collapse",
+  "case_signal": "post_click_collapse",
+  "allowed_diagnosis_status": [
+    "stable",
+    "provisional"
+  ],
+  "expected_constraint_domain": "growth_funnel",
+  "expected_constraint_code_any_of": [
+    "click_to_usable_landing_experience",
+    "landing_to_purchase_intent"
+  ],
+  "expected_primary_stage_any_of": [
+    "landing",
+    "commerce",
+    "payment"
+  ],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "优先扩大素材产量或直接加预算"
+  ],
+  "expected_experiment_order": []
+}

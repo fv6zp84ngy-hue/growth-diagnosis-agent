@@ -1,0 +1,23 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G05_attribution_conflict",
+  "case_signal": "attribution_conflict",
+  "allowed_diagnosis_status": [
+    "provisional",
+    "insufficient_evidence"
+  ],
+  "expected_constraint_domain": "reconciliation",
+  "expected_constraint_code_any_of": [
+    "attribution_conflict"
+  ],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [
+    "reconciliation"
+  ],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "判断某平台欺诈或错报"
+  ],
+  "expected_experiment_order": []
+}

@@ -1,0 +1,25 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G02_cpa_decomposition",
+  "case_signal": "cpa_decomposition",
+  "allowed_diagnosis_status": [
+    "stable",
+    "provisional"
+  ],
+  "expected_constraint_domain": "growth_funnel",
+  "expected_constraint_code_any_of": [
+    "landing_to_purchase_intent",
+    "payment_completion"
+  ],
+  "expected_primary_stage_any_of": [
+    "commerce",
+    "payment"
+  ],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "只把 CPA 变化归咎于 CPM"
+  ],
+  "expected_experiment_order": []
+}

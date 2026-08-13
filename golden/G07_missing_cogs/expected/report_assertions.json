@@ -1,0 +1,27 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G07_missing_cogs",
+  "case_signal": "missing_cogs",
+  "allowed_diagnosis_status": [
+    "provisional",
+    "insufficient_evidence"
+  ],
+  "expected_constraint_domain": "economics_input",
+  "expected_constraint_code_any_of": [
+    "missing_cogs"
+  ],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [
+    "economics_input"
+  ],
+  "expected_disabled_capabilities": [
+    "cm3",
+    "gross_margin",
+    "budget_margin_impact"
+  ],
+  "required_claims": [],
+  "forbidden_claims": [
+    "把缺失 COGS 当作零成本"
+  ],
+  "expected_experiment_order": []
+}

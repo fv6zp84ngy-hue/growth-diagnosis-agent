@@ -1,0 +1,14 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G08_multi_currency_no_fx",
+  "case_signal": "multi_currency_no_fx",
+  "required_metric_assertions": [
+    {
+      "metric_id": "blended_roas",
+      "period": "current",
+      "operator": "status",
+      "expected": "blocked_no_fx"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

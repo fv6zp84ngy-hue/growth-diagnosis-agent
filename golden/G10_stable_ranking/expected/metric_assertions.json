@@ -1,0 +1,18 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G10_stable_ranking",
+  "case_signal": "stable_experiment_ranking",
+  "required_metric_assertions": [
+    {
+      "metric_id": "experiment_score",
+      "period": "current",
+      "operator": "deterministic",
+      "expected_order": [
+        "EXP-001",
+        "EXP-002",
+        "EXP-003"
+      ]
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

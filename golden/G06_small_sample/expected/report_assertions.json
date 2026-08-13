@@ -1,0 +1,22 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G06_small_sample",
+  "case_signal": "small_sample_protection",
+  "allowed_diagnosis_status": [
+    "provisional",
+    "insufficient_evidence"
+  ],
+  "expected_constraint_domain": null,
+  "expected_constraint_code_any_of": [],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [
+    "stable_primary_constraint",
+    "strong_budget_action"
+  ],
+  "required_claims": [],
+  "forbidden_claims": [
+    "将小样本波动写成稳定异常"
+  ],
+  "expected_experiment_order": []
+}

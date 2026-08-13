@@ -1,0 +1,25 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G04_refund_fulfillment_erosion",
+  "case_signal": "refund_fulfillment_erosion",
+  "allowed_diagnosis_status": [
+    "stable",
+    "provisional"
+  ],
+  "expected_constraint_domain": "growth_funnel",
+  "expected_constraint_code_any_of": [
+    "order_quality_after_acquisition",
+    "platform_efficiency_vs_cm3"
+  ],
+  "expected_primary_stage_any_of": [
+    "refund_fulfillment",
+    "economics"
+  ],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "把订单增长直接表述为健康增长"
+  ],
+  "expected_experiment_order": []
+}

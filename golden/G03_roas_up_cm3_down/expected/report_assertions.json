@@ -1,0 +1,23 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G03_roas_up_cm3_down",
+  "case_signal": "platform_roas_up_cm3_down",
+  "allowed_diagnosis_status": [
+    "stable",
+    "provisional"
+  ],
+  "expected_constraint_domain": "growth_funnel",
+  "expected_constraint_code_any_of": [
+    "platform_efficiency_vs_cm3"
+  ],
+  "expected_primary_stage_any_of": [
+    "economics"
+  ],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "仅按 platform ROAS 放大预算"
+  ],
+  "expected_experiment_order": []
+}

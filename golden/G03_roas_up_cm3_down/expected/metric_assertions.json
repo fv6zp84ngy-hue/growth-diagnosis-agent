@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G03_roas_up_cm3_down",
+  "case_signal": "platform_roas_up_cm3_down",
+  "required_metric_assertions": [
+    {
+      "metric_id": "platform_roas",
+      "period": "current",
+      "operator": "higher_than",
+      "reference": "comparison"
+    },
+    {
+      "metric_id": "cm3",
+      "period": "current",
+      "operator": "status",
+      "expected": "degraded"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

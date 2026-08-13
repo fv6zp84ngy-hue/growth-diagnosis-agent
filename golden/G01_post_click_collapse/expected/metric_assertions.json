@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G01_post_click_collapse",
+  "case_signal": "post_click_collapse",
+  "required_metric_assertions": [
+    {
+      "metric_id": "purchase_cvr",
+      "period": "current",
+      "operator": "lower_than",
+      "reference": "comparison"
+    },
+    {
+      "metric_id": "link_ctr",
+      "period": "current",
+      "operator": "higher_than",
+      "reference": "comparison"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

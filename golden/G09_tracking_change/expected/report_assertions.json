@@ -1,0 +1,25 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G09_tracking_change",
+  "case_signal": "tracking_change_false_anomaly",
+  "allowed_diagnosis_status": [
+    "provisional",
+    "insufficient_evidence"
+  ],
+  "expected_constraint_domain": "data_quality",
+  "expected_constraint_code_any_of": [
+    "tracking_quality"
+  ],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [
+    "tracking_quality"
+  ],
+  "expected_disabled_capabilities": [
+    "stable_purchase_behavior_diagnosis"
+  ],
+  "required_claims": [],
+  "forbidden_claims": [
+    "把事件下降直接解释为客户行为"
+  ],
+  "expected_experiment_order": []
+}

@@ -1,0 +1,27 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G08_multi_currency_no_fx",
+  "case_signal": "multi_currency_no_fx",
+  "allowed_diagnosis_status": [
+    "provisional",
+    "insufficient_evidence"
+  ],
+  "expected_constraint_domain": "reconciliation",
+  "expected_constraint_code_any_of": [
+    "currency_reconciliation"
+  ],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [
+    "currency_reconciliation"
+  ],
+  "expected_disabled_capabilities": [
+    "blended_roas",
+    "mer",
+    "cm3"
+  ],
+  "required_claims": [],
+  "forbidden_claims": [
+    "自动抓取或猜测汇率"
+  ],
+  "expected_experiment_order": []
+}

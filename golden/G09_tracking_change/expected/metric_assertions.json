@@ -1,0 +1,14 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G09_tracking_change",
+  "case_signal": "tracking_change_false_anomaly",
+  "required_metric_assertions": [
+    {
+      "metric_id": "web_purchases",
+      "period": "current",
+      "operator": "status",
+      "expected": "not_comparable_tracking_change"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

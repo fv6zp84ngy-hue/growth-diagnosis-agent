@@ -1,0 +1,20 @@
+{
+  "expected_version": "0.1",
+  "case_id": "G06_small_sample",
+  "case_signal": "small_sample_protection",
+  "required_metric_assertions": [
+    {
+      "metric_id": "web_purchases",
+      "period": "current",
+      "operator": "less_than",
+      "expected": 20
+    },
+    {
+      "metric_id": "primary_constraint",
+      "period": "current",
+      "operator": "status",
+      "expected": "observation_small_sample"
+    }
+  ],
+  "note": "Assertions define later-phase expected behavior; Stage 1 does not calculate the metrics."
+}

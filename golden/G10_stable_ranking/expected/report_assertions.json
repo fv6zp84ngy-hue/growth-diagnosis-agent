@@ -1,0 +1,22 @@
+{
+  "expected_version": "0.2",
+  "case_id": "G10_stable_ranking",
+  "case_signal": "stable_experiment_ranking",
+  "allowed_diagnosis_status": [
+    "stable"
+  ],
+  "expected_constraint_domain": null,
+  "expected_constraint_code_any_of": [],
+  "expected_primary_stage_any_of": [],
+  "expected_hard_boundaries": [],
+  "expected_disabled_capabilities": [],
+  "required_claims": [],
+  "forbidden_claims": [
+    "让 LLM 改写固定评分或静默改变排序"
+  ],
+  "expected_experiment_order": [
+    "EXP-001",
+    "EXP-002",
+    "EXP-003"
+  ]
+}
