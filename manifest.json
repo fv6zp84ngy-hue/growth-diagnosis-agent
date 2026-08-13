@@ -1,0 +1,34 @@
+{
+  "manifest_version": "0.1",
+  "data_classification": "simulated",
+  "generated_by": "fixtures/build_golden.py",
+  "golden_cases": [
+    "G01_post_click_collapse",
+    "G02_cpa_decomposition",
+    "G03_roas_up_cm3_down",
+    "G04_refund_fulfillment_erosion",
+    "G05_attribution_conflict",
+    "G06_small_sample",
+    "G07_missing_cogs",
+    "G08_multi_currency_no_fx",
+    "G09_tracking_change",
+    "G10_stable_ranking"
+  ],
+  "schema_cases": [
+    "SCHEMA-01",
+    "SCHEMA-02",
+    "SCHEMA-03",
+    "SCHEMA-04",
+    "SCHEMA-05",
+    "SCHEMA-06",
+    "SCHEMA-07",
+    "SCHEMA-08",
+    "SCHEMA-09"
+  ],
+  "mappings": [
+    "meta-v1",
+    "tiktok-v1",
+    "reddit-v1"
+  ],
+  "expected_is_not_runtime_input": true
+}
