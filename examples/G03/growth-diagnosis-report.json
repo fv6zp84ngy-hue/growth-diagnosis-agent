@@ -1,0 +1,1364 @@
+{
+  "analysis_id": "G03_roas_up_cm3_down",
+  "audit_log": [
+    {
+      "analysis_id": "G03_roas_up_cm3_down",
+      "event": "full_diagnosis_started",
+      "llm_mode": "disabled"
+    }
+  ],
+  "budget_margin_impact": {
+    "reason": "Missing eligible volume, expected change, unit contribution or incremental cost.",
+    "scenarios": [
+      {
+        "base": null,
+        "conservative": null,
+        "formula": "eligible_volume * expected_change * unit_contribution - incremental_cost",
+        "missing_variables": [
+          "eligible_volume",
+          "expected_change",
+          "unit_contribution",
+          "incremental_cost"
+        ],
+        "status": "not_monetized",
+        "upside": null
+      }
+    ],
+    "status": "not_monetized"
+  },
+  "data_disclosure": {
+    "classification": "simulated",
+    "expected_assertions_included": false,
+    "raw_csv_included": false,
+    "reporting_currency": "USD",
+    "reporting_timezone": "UTC",
+    "sources": [
+      "ads-ddb37250c38e9446",
+      "orders-1c98e9dbfba59795",
+      "web_funnel-254ad2bb15c8a8ce"
+    ]
+  },
+  "data_quality": {
+    "analysis_status": "pass_with_warnings",
+    "capability_statuses": {
+      "date": "pass_with_warnings",
+      "reconciliation": "pass_with_warnings"
+    },
+    "dataset_statuses": {
+      "ads-ddb37250c38e9446": "pass_with_warnings",
+      "orders-1c98e9dbfba59795": "pass_with_warnings",
+      "web_funnel-254ad2bb15c8a8ce": "pass_with_warnings"
+    },
+    "downstream_allowed": true,
+    "issue_counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 0,
+      "warning": 3
+    },
+    "issues": [
+      {
+        "affected_capabilities": [
+          "date",
+          "reconciliation"
+        ],
+        "dataset_id": "ads-ddb37250c38e9446",
+        "field": "source_timezone",
+        "issue_id": "DQ-TZ-001:ads-ddb37250c38e9446:source_timezone:0",
+        "lineage": [
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "fee7778c69b6a5b88aea85d75f0c653df645a6b449b5a7a5553306b94372f203",
+            "source_column": "date",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ea3bd73e2b506e00527232b3ed743c066da83a8e3066f62a71e75eb9b4aa1db6",
+            "source_column": "platform",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "f834c59a312004d9cfa7bb828cfb9482ad343e939b3a8c2cb46ac9d84fd0358f",
+            "source_column": "account_id",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "3826527d1dbf5c538c783aff0cad252fc80bbda305e50671283afa33d5ec4521",
+            "source_column": "campaign_id",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "a26cdf3a6e709124385d4d7eb9bff6b897a58ed5597fbab779b89849dbe81b21",
+            "source_column": "currency",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "d66c66a96157220af2fe47c6d564d0d2a61d9d441a2e52a92bc78b15876053c8",
+            "source_column": "spend",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "39e5b4830d4d9c14db7368a95b65d5463ea3d09520373723430c03a5a453b5df",
+            "source_column": "impressions",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+            "source_column": "link_clicks",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8",
+            "source_column": "landing_page_views",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "source_column": "platform_conversions",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "2c72e5643dc8a46dd3a7f18543e8dfd997089391fcaf42979df32233df615521",
+            "source_column": "platform_revenue",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "03952d2f9f79855bfa1f9542ac3c6e81ba262ca3c504ca3dbac50426403f6f29",
+            "source_column": "attribution_setting",
+            "source_dataset_id": "ads-ddb37250c38e9446",
+            "source_file_hash": "43d35a8c5ff2db2d8970bfb4bb8cd38df8800bb72f90377da299d1990d93011a",
+            "source_row": 2
+          }
+        ],
+        "message": "Source timezone is missing.",
+        "remediation": "Declare the source timezone before comparing daily facts.",
+        "rule_id": "DQ-TZ-001",
+        "severity": "warning"
+      },
+      {
+        "affected_capabilities": [
+          "date",
+          "reconciliation"
+        ],
+        "dataset_id": "web_funnel-254ad2bb15c8a8ce",
+        "field": "source_timezone",
+        "issue_id": "DQ-TZ-001:web_funnel-254ad2bb15c8a8ce:source_timezone:0",
+        "lineage": [
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "fee7778c69b6a5b88aea85d75f0c653df645a6b449b5a7a5553306b94372f203",
+            "source_column": "date",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ea3bd73e2b506e00527232b3ed743c066da83a8e3066f62a71e75eb9b4aa1db6",
+            "source_column": "source",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "815db838229158883ede06fb7bc02b24e12a4c458a9623f3ebf8e02209fc886c",
+            "source_column": "medium",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "3826527d1dbf5c538c783aff0cad252fc80bbda305e50671283afa33d5ec4521",
+            "source_column": "campaign_key",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8",
+            "source_column": "sessions",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8",
+            "source_column": "landing_page_views",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "source_column": "add_to_carts",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "source_column": "checkout_starts",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "source_column": "payment_attempts",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "source_column": "web_purchases",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "9c2fc73bdcb5b0ce9e2273bb82708f032f69df9093fae520cdc15c0e02df3bfa",
+            "source_column": "web_purchase_revenue",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "a26cdf3a6e709124385d4d7eb9bff6b897a58ed5597fbab779b89849dbe81b21",
+            "source_column": "currency",
+            "source_dataset_id": "web_funnel-254ad2bb15c8a8ce",
+            "source_file_hash": "acb31ccccc6c7c4fe1e0d1249e9d5a896f911423c58aaebcadfae110a39971fc",
+            "source_row": 2
+          }
+        ],
+        "message": "Source timezone is missing.",
+        "remediation": "Declare the source timezone before comparing daily facts.",
+        "rule_id": "DQ-TZ-001",
+        "severity": "warning"
+      },
+      {
+        "affected_capabilities": [
+          "date",
+          "reconciliation"
+        ],
+        "dataset_id": "orders-1c98e9dbfba59795",
+        "field": "source_timezone",
+        "issue_id": "DQ-TZ-001:orders-1c98e9dbfba59795:source_timezone:0",
+        "lineage": [
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "fee7778c69b6a5b88aea85d75f0c653df645a6b449b5a7a5553306b94372f203",
+            "source_column": "date",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "67647c31765532d237b369961ff3f2d678994fdc1743c56e29eb1317b8835c5c",
+            "source_column": "store_id",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "815db838229158883ede06fb7bc02b24e12a4c458a9623f3ebf8e02209fc886c",
+            "source_column": "channel_key",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "3826527d1dbf5c538c783aff0cad252fc80bbda305e50671283afa33d5ec4521",
+            "source_column": "campaign_key",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "a26cdf3a6e709124385d4d7eb9bff6b897a58ed5597fbab779b89849dbe81b21",
+            "source_column": "currency",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "source_column": "orders",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "31e0be788bd443077f1e9e9bbb12e985865522a4e6e8e1d6207628ecd1d98318",
+            "source_column": "gross_item_revenue",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "b9e68997954424ad1a808442983b9e854f1fe2d01c3e8c695aefe06197253679",
+            "source_column": "discounts",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "a8994a9020c4c3c2ad52f5ea86644fea733f40ee98af95a05a5bd864a2875f67",
+            "source_column": "refunds",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "4ff4f4e8f056b472b130013c2c12e9c1038d417d4428fd6655d96eedc9c5c44b",
+            "source_column": "sales_tax",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "561b2814d3c09e62a92442c946307918f7f63f833c84876c08bd4c406767e53b",
+            "source_column": "shipping_revenue",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "be63eced63c43f110b2561ce16fcc9ce97d1640e27c1e910d94a15ddb2db6f97",
+            "source_column": "cogs",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "b9e68997954424ad1a808442983b9e854f1fe2d01c3e8c695aefe06197253679",
+            "source_column": "payment_fees",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "f29c3d3c9f5e4b41edb8e92fc4d81c909f1c94b80d9b4dc33b9817de5f4126ff",
+            "source_column": "fulfillment_cost",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "561b2814d3c09e62a92442c946307918f7f63f833c84876c08bd4c406767e53b",
+            "source_column": "shipping_subsidy",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          },
+          {
+            "mapping_version": "canonical-v1",
+            "raw_value_hash": "561b2814d3c09e62a92442c946307918f7f63f833c84876c08bd4c406767e53b",
+            "source_column": "other_variable_cost",
+            "source_dataset_id": "orders-1c98e9dbfba59795",
+            "source_file_hash": "0cb75a427c8549ca5280b1acb3703fe6749996139db47173135c92d1254bcaed",
+            "source_row": 2
+          }
+        ],
+        "message": "Source timezone is missing.",
+        "remediation": "Declare the source timezone before comparing daily facts.",
+        "rule_id": "DQ-TZ-001",
+        "severity": "warning"
+      }
+    ],
+    "quality_version": "0.1"
+  },
+  "deterministic_fingerprint": "af88902f51656b0ee7402d2dcbc1ec37a6bda5f989e75bb10cdecf8f8d5130cc",
+  "engine_versions": {
+    "canonical_schema_version": "0.1",
+    "config_version": "0.1",
+    "metric_engine_version": "0.1",
+    "package_version": "0.1.0",
+    "report_schema_version": "0.1",
+    "rule_engine_version": "not_implemented"
+  },
+  "evidence_and_confidence": {
+    "candidate_constraints": [
+      {
+        "candidate_constraint": "platform_efficiency_vs_cm3",
+        "constraint_id": "CC-R-ECONOMICS",
+        "counter_evidence_ids": [],
+        "defer_reason": null,
+        "evidence_confidence": {
+          "data_completeness": 74.5,
+          "dependency_penalty": 10,
+          "direct_observability": 100.0,
+          "formula_version": "0.1",
+          "level": "fairly_strong",
+          "recency": 100.0,
+          "source_quality": 80.0,
+          "total": 80.17,
+          "triangulation": 100
+        },
+        "hard_boundary": false,
+        "prohibited_claims": [
+          "Platform ROAS justifies budget scale"
+        ],
+        "required_follow_up": [
+          "Reconcile platform ledger to realized margin components."
+        ],
+        "rule_id": "R-ECONOMICS",
+        "rule_version": "0.1",
+        "score": 82.63,
+        "score_breakdown": {
+          "business_outcome_impact": 95,
+          "causal_leverage": 86,
+          "controllability": 52,
+          "evidence_strength": 80.17,
+          "stage_urgency": 88
+        },
+        "stage": "economics",
+        "status": "primary",
+        "supporting_evidence_ids": [
+          "EV-cm3:economics:anomaly",
+          "EV-gross_margin:economics:anomaly",
+          "EV-mer:economics:anomaly",
+          "EV-net_revenue:economics:observation",
+          "EV-realized_roas:economics:anomaly",
+          "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+          "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+          "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+          "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+          "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+        ]
+      },
+      {
+        "candidate_constraint": "order_quality_after_acquisition",
+        "constraint_id": "CC-R-REFUND",
+        "counter_evidence_ids": [],
+        "defer_reason": "Lower score or insufficient separation from primary.",
+        "evidence_confidence": {
+          "data_completeness": 70.0,
+          "dependency_penalty": 10,
+          "direct_observability": 100.0,
+          "formula_version": "0.1",
+          "level": "fairly_strong",
+          "recency": 100.0,
+          "source_quality": 80.0,
+          "total": 79.5,
+          "triangulation": 100
+        },
+        "hard_boundary": false,
+        "prohibited_claims": [
+          "Acquisition growth is healthy growth"
+        ],
+        "required_follow_up": [
+          "Join refund reason, SKU and fulfillment cohort."
+        ],
+        "rule_id": "R-REFUND",
+        "rule_version": "0.1",
+        "score": 78.85,
+        "score_breakdown": {
+          "business_outcome_impact": 90,
+          "causal_leverage": 78,
+          "controllability": 55,
+          "evidence_strength": 79.5,
+          "stage_urgency": 82
+        },
+        "stage": "refund_fulfillment",
+        "status": "secondary",
+        "supporting_evidence_ids": [
+          "EV-realized_orders:refund_fulfillment:observation",
+          "EV-refund_rate_value:refund_fulfillment:anomaly",
+          "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+          "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+          "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+          "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+          "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+        ]
+      },
+      {
+        "candidate_constraint": "decision_evidence_completeness",
+        "constraint_id": "CC-R-DATA",
+        "counter_evidence_ids": [],
+        "defer_reason": "Lower score or insufficient separation from primary.",
+        "evidence_confidence": {
+          "data_completeness": 0,
+          "dependency_penalty": 0,
+          "direct_observability": 0,
+          "formula_version": "0.1",
+          "level": "unsupported",
+          "recency": 0,
+          "source_quality": 0,
+          "total": 0,
+          "triangulation": 0
+        },
+        "hard_boundary": false,
+        "prohibited_claims": [
+          "Missing data equals zero cost or zero impact"
+        ],
+        "required_follow_up": [
+          "Collect the missing field or fix the quality issue."
+        ],
+        "rule_id": "R-DATA",
+        "rule_version": "0.1",
+        "score": 68.0,
+        "score_breakdown": {
+          "business_outcome_impact": 92,
+          "causal_leverage": 72,
+          "controllability": 92,
+          "evidence_strength": 0,
+          "stage_urgency": 86
+        },
+        "stage": "data",
+        "status": "secondary",
+        "supporting_evidence_ids": []
+      }
+    ],
+    "items": [
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:refund_rate_value",
+        "evidence_id": "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+        "lineage": [
+          {
+            "observation_id": "0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33"
+          }
+        ],
+        "observation": "refund_rate_value observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:refund_rate_value",
+        "evidence_id": "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+        "lineage": [
+          {
+            "observation_id": "0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33"
+          }
+        ],
+        "observation": "refund_rate_value observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_roas",
+        "evidence_id": "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+        "lineage": [
+          {
+            "observation_id": "52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7"
+          }
+        ],
+        "observation": "realized_roas observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_roas",
+        "evidence_id": "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+        "lineage": [
+          {
+            "observation_id": "52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7"
+          }
+        ],
+        "observation": "realized_roas observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_orders",
+        "evidence_id": "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+        "lineage": [
+          {
+            "observation_id": "890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3"
+          }
+        ],
+        "observation": "realized_orders observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_orders",
+        "evidence_id": "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+        "lineage": [
+          {
+            "observation_id": "890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3"
+          }
+        ],
+        "observation": "realized_orders observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:platform_roas",
+        "evidence_id": "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+        "lineage": [
+          {
+            "observation_id": "8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998"
+          }
+        ],
+        "observation": "platform_roas observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:platform_roas",
+        "evidence_id": "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+        "lineage": [
+          {
+            "observation_id": "8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998"
+          }
+        ],
+        "observation": "platform_roas observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:cm3",
+        "evidence_id": "EV-cm3:economics:anomaly",
+        "lineage": [
+          {
+            "metric_id": "cm3",
+            "observation_id": "EV-cm3:economics:anomaly"
+          }
+        ],
+        "observation": "cm3 down with status anomaly",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 85,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:cm3",
+        "evidence_id": "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c",
+        "lineage": [
+          {
+            "observation_id": "f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+          }
+        ],
+        "observation": "cm3 observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:cm3",
+        "evidence_id": "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c",
+        "lineage": [
+          {
+            "observation_id": "f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+          }
+        ],
+        "observation": "cm3 observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 70,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:gross_margin",
+        "evidence_id": "EV-gross_margin:economics:anomaly",
+        "lineage": [
+          {
+            "metric_id": "gross_margin",
+            "observation_id": "EV-gross_margin:economics:anomaly"
+          }
+        ],
+        "observation": "gross_margin down with status anomaly",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 85,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:mer",
+        "evidence_id": "EV-mer:economics:anomaly",
+        "lineage": [
+          {
+            "metric_id": "mer",
+            "observation_id": "EV-mer:economics:anomaly"
+          }
+        ],
+        "observation": "mer down with status anomaly",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 85,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:net_revenue",
+        "evidence_id": "EV-net_revenue:economics:observation",
+        "lineage": [
+          {
+            "metric_id": "net_revenue",
+            "observation_id": "EV-net_revenue:economics:observation"
+          }
+        ],
+        "observation": "net_revenue down with status observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 55,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_orders",
+        "evidence_id": "EV-realized_orders:refund_fulfillment:observation",
+        "lineage": [
+          {
+            "metric_id": "realized_orders",
+            "observation_id": "EV-realized_orders:refund_fulfillment:observation"
+          }
+        ],
+        "observation": "realized_orders flat with status observation",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 55,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:realized_roas",
+        "evidence_id": "EV-realized_roas:economics:anomaly",
+        "lineage": [
+          {
+            "metric_id": "realized_roas",
+            "observation_id": "EV-realized_roas:economics:anomaly"
+          }
+        ],
+        "observation": "realized_roas down with status anomaly",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 85,
+        "supports_candidate_ids": [
+          "CC-R-ECONOMICS"
+        ]
+      },
+      {
+        "claim_type": "derived",
+        "dependency_group": "metric:refund_rate_value",
+        "evidence_id": "EV-refund_rate_value:refund_fulfillment:anomaly",
+        "lineage": [
+          {
+            "metric_id": "refund_rate_value",
+            "observation_id": "EV-refund_rate_value:refund_fulfillment:anomaly"
+          }
+        ],
+        "observation": "refund_rate_value up with status anomaly",
+        "quality_grade": "B",
+        "source_freshness": "current_period",
+        "strength": 85,
+        "supports_candidate_ids": [
+          "CC-R-REFUND"
+        ]
+      }
+    ]
+  },
+  "executive_diagnosis": {
+    "first_action": "按平台账本与订单 CM3 对账后再验证折扣/成本 mix",
+    "interpretation_status": "deterministic_fallback",
+    "status": "provisional",
+    "summary": "当前最强候选约束为 platform_efficiency_vs_cm3，状态为 provisional；这只是规则与证据支持的候选解释。"
+  },
+  "funnel_decomposition": [
+    {
+      "anomaly_ids": [
+        "impressions:delivery:observation",
+        "spend:delivery:observation",
+        "cpm:delivery:observation",
+        "frequency:delivery:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "impressions",
+        "spend"
+      ],
+      "stage_id": "delivery",
+      "status": "stable_observation",
+      "supporting_metric_ids": [
+        "cpm",
+        "frequency"
+      ],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "link_ctr:engagement:observation",
+        "cpc:engagement:observation",
+        "link_clicks:engagement:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "link_ctr",
+        "cpc"
+      ],
+      "stage_id": "engagement",
+      "status": "stable_observation",
+      "supporting_metric_ids": [
+        "link_clicks"
+      ],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "click_to_lpv_rate:landing:observation",
+        "lpv_to_session_rate:landing:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "click_to_lpv_rate",
+        "lpv_to_session_rate"
+      ],
+      "stage_id": "landing",
+      "status": "stable_observation",
+      "supporting_metric_ids": [],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "add_to_cart_rate:commerce:observation",
+        "checkout_start_rate:commerce:observation",
+        "session_purchase_cvr:commerce:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "add_to_cart_rate",
+        "checkout_start_rate",
+        "session_purchase_cvr"
+      ],
+      "stage_id": "commerce",
+      "status": "stable_observation",
+      "supporting_metric_ids": [],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "payment_attempt_rate:payment:observation",
+        "payment_success_rate:payment:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "payment_attempt_rate",
+        "payment_success_rate"
+      ],
+      "stage_id": "payment",
+      "status": "stable_observation",
+      "supporting_metric_ids": [],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "refund_rate_value:refund_fulfillment:anomaly",
+        "realized_orders:refund_fulfillment:observation"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "refund_rate_value"
+      ],
+      "stage_id": "refund_fulfillment",
+      "status": "degraded",
+      "supporting_metric_ids": [
+        "realized_orders"
+      ],
+      "unknowns": []
+    },
+    {
+      "anomaly_ids": [
+        "net_revenue:economics:observation",
+        "gross_margin:economics:anomaly",
+        "cm3:economics:anomaly",
+        "cm3_margin:economics:small_sample",
+        "realized_roas:economics:anomaly",
+        "mer:economics:anomaly"
+      ],
+      "conflicting_evidence": [],
+      "metric_observation_ids": [],
+      "primary_metric_ids": [
+        "net_revenue",
+        "gross_margin",
+        "cm3",
+        "cm3_margin"
+      ],
+      "stage_id": "economics",
+      "status": "degraded",
+      "supporting_metric_ids": [
+        "realized_roas",
+        "mer"
+      ],
+      "unknowns": []
+    }
+  ],
+  "generated_at": "2026-08-12T13:54:08Z",
+  "human_approval_checkpoint": {
+    "experiments": [
+      {
+        "experiment_id": "EXP-ECONOMICS-001",
+        "status": "pending_review"
+      }
+    ],
+    "report_fingerprint": "af88902f51656b0ee7402d2dcbc1ec37a6bda5f989e75bb10cdecf8f8d5130cc",
+    "status": "pending_review"
+  },
+  "interpretation_fingerprint": "2012d2e324adbfd79e9392d1a40335a4f2b486e41decf64977718ee5d27cee61",
+  "metric_reconciliation": {
+    "dual_ledger": true,
+    "notes": [
+      "Platform-attributed conversions/revenue are not added into realized business orders/revenue.",
+      "No user-level reattribution or FX lookup is performed."
+    ],
+    "periods": {
+      "comparison": {
+        "business_scope": {
+          "currency": [
+            "USD"
+          ],
+          "realized_net_revenue": "5390.00",
+          "realized_orders": "56"
+        },
+        "comparable_subset": {
+          "conversion_variance": "14",
+          "conversion_variance_rate": "0.25",
+          "conversion_variance_reason": null,
+          "is_comparable": true,
+          "join_coverage": "100",
+          "revenue_variance": "-1890.00",
+          "revenue_variance_rate": "-0.3506493506493506493506493506",
+          "revenue_variance_reason": null
+        },
+        "lineage": [
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "364184d8606bb88b803c1598130713139babd28b0001d9ddffb131b9c9b497e3"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "523ac8d8b6a6fc0fda98d368140625a174ef964ee0ebefaeb102b0d458b87fb5"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "f8d464b023515114cf7d4967501b6fa292fbe3d92b1d18137abcfcc514727fa6"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "31c1db394d4527ae34ee86a3b66b7bca79d1390c0a6e20862a1204a72eb529c5"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "59c3d864d7a2449cfcf268ea65849b054f63e356b0082757645246c369d799e0"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "eb124376a36c543de80be5bd35b18e83736a8afad28502d05edd2dcb361386c5"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "7db34a4769f49a3d6261438d7ad8bbfc72c666606349de139a293bdb860b864d"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "f144e1cd50b7a6def631734bf731c01e4a1fca7cc742fe0c7781a03daebd021b"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "96fef3c39229140232dd4abe7ba278053e7dfe0ad73f65e3c0687e30c8281253"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "7b30b22da2c59df22fd4152654be7d01228d9872f481623c6b93dcca5cb4f358"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "c3b79c4fe2adda09e9669bf7401824d507acd3c860aa4f5e1f972c11a7f4511d"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "32276208e18137459cbeb51c32a70d2977a77ef2f05cbe347e0a880f1c2bd95f"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "6c51f6bb5b902e63e69708865410c467352acc66caf90c83fb678007b8d7e2b2"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "790b4e75065975c63bb1c136606f47bea4ac5b923282064248629702a05b4d61"
+          }
+        ],
+        "platform_scope": {
+          "currency": [
+            "USD"
+          ],
+          "platform_conversions": "70",
+          "platform_revenue": "3500.00"
+        },
+        "reconciliation_confidence": {
+          "attribution_compatibility": "70",
+          "data_completeness": "100",
+          "data_freshness": "100",
+          "formula": "0.30*data_completeness + 0.25*join_coverage + 0.20*attribution_compatibility + 0.15*time_currency_alignment + 0.10*data_freshness",
+          "formula_version": "0.1",
+          "join_coverage": "100",
+          "level": "high",
+          "time_currency_alignment": "60",
+          "total": "88.00"
+        }
+      },
+      "current": {
+        "business_scope": {
+          "currency": [
+            "USD"
+          ],
+          "realized_net_revenue": "4340.00",
+          "realized_orders": "56"
+        },
+        "comparable_subset": {
+          "conversion_variance": "28",
+          "conversion_variance_rate": "0.5",
+          "conversion_variance_reason": null,
+          "is_comparable": true,
+          "join_coverage": "100",
+          "revenue_variance": "560.00",
+          "revenue_variance_rate": "0.1290322580645161290322580645",
+          "revenue_variance_reason": null
+        },
+        "lineage": [
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "97b801bb01df795264af5c7fe72229bfbbaeff99ebcc51247ab218f7a12a3900"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "62e095c3e887648cc8b3fefb1df34d4a3bf7e52a98938ce303189679d6329222"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "ea4ae1354f8e8f723ddc14e1889adfbdb796f57e447fb501772cce68a6c7bc88"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "c33626bc56bc4959118ef9907b67f5b8f70542afbc9673341de136627a202e1d"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "7aa02b1934e91086891496a02057d13432b86c9b6d84963542c83591ede70e8e"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "90202b3035995ba7808f782054693055053af5156724d0a28a8f01ea46fe060a"
+          },
+          {
+            "dataset_id": "ads-ddb37250c38e9446",
+            "row_id": "f3bf20e6d6b1bd8e9b8a108a60b7f94fb47d9eae7f887e81c0b22ea2ad15530f"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "cc0dda261d8c7e934fb0fa56884c87506d24bca71aa21468eca784a8836f2274"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "c875bf11c7cf28769dcec443d9be1ba253096b2d7a267e0cace392857db0973c"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "e099a9b01931a87bf04457bdc8e6dced9cb0ad62dbdcf7547f6d516ae1142c9f"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "7ab339f45607f13ac0ffd8d6e15afc53b30a8cc82c8740b36b5cbff237bf0e78"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "ff9a5391e81998576f7db898667031ceeacb11d392ebf33f49aca718eb7f0eb9"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "3bcaec8b2122172dc348cc2c2dd8284db9072586619f1d459a8c078d5467677f"
+          },
+          {
+            "dataset_id": "orders-1c98e9dbfba59795",
+            "row_id": "cf68797dbcb61e0e68b85632a672595f16e8f01667778af090575368d45919e9"
+          }
+        ],
+        "platform_scope": {
+          "currency": [
+            "USD"
+          ],
+          "platform_conversions": "84",
+          "platform_revenue": "4900.00"
+        },
+        "reconciliation_confidence": {
+          "attribution_compatibility": "70",
+          "data_completeness": "100",
+          "data_freshness": "100",
+          "formula": "0.30*data_completeness + 0.25*join_coverage + 0.20*attribution_compatibility + 0.15*time_currency_alignment + 0.10*data_freshness",
+          "formula_version": "0.1",
+          "join_coverage": "100",
+          "level": "high",
+          "time_currency_alignment": "60",
+          "total": "88.00"
+        }
+      }
+    },
+    "reconciliation_version": "0.1"
+  },
+  "primary_growth_constraint": {
+    "candidate_constraint": "platform_efficiency_vs_cm3",
+    "constraint_id": "CC-R-ECONOMICS",
+    "counter_evidence_ids": [],
+    "defer_reason": null,
+    "evidence_confidence": {
+      "data_completeness": 74.5,
+      "dependency_penalty": 10,
+      "direct_observability": 100.0,
+      "formula_version": "0.1",
+      "level": "fairly_strong",
+      "recency": 100.0,
+      "source_quality": 80.0,
+      "total": 80.17,
+      "triangulation": 100
+    },
+    "hard_boundary": false,
+    "prohibited_claims": [
+      "Platform ROAS justifies budget scale"
+    ],
+    "required_follow_up": [
+      "Reconcile platform ledger to realized margin components."
+    ],
+    "rule_id": "R-ECONOMICS",
+    "rule_version": "0.1",
+    "score": 82.63,
+    "score_breakdown": {
+      "business_outcome_impact": 95,
+      "causal_leverage": 86,
+      "controllability": 52,
+      "evidence_strength": 80.17,
+      "stage_urgency": 88
+    },
+    "stage": "economics",
+    "status": "primary",
+    "supporting_evidence_ids": [
+      "EV-cm3:economics:anomaly",
+      "EV-gross_margin:economics:anomaly",
+      "EV-mer:economics:anomaly",
+      "EV-net_revenue:economics:observation",
+      "EV-realized_roas:economics:anomaly",
+      "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+      "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+      "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+      "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+      "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+    ]
+  },
+  "ranked_hypotheses": [
+    {
+      "confidence": "medium",
+      "counter_evidence_ids": [],
+      "disconfirmation_condition": "相关阶段指标恢复而下游结果仍不改善。",
+      "evidence_ids": [
+        "EV-cm3:economics:anomaly",
+        "EV-gross_margin:economics:anomaly",
+        "EV-mer:economics:anomaly",
+        "EV-net_revenue:economics:observation",
+        "EV-realized_roas:economics:anomaly",
+        "EV-0000300eb366a02bf5fca8c5b287ab103cca7df35434a42da95060ac35423d33",
+        "EV-52e9836b06754f742650a59263f20a5a6deddc74b07ad43862890ff53ace5ca7",
+        "EV-890ec1ef1f1b9008eb60c5884efbefe88122b1582b2cade59a5e5434279a6fc3",
+        "EV-8fb8f49c918cbb651d299f43648f4c94a3467835b908914706248b9034f1e998",
+        "EV-f24245f30bb22c9274713e949f93cbc3392e53c335e421da2733381425bce74c"
+      ],
+      "hypothesis_id": "H-CC-R-ECONOMICS",
+      "mechanism": "该阶段指标变化通过漏斗传导至经营结果，但仍需实验或补充数据验证。",
+      "next_information": [
+        "Reconcile platform ledger to realized margin components."
+      ],
+      "statement": "platform_efficiency_vs_cm3 可能限制当前 CM3 表现。"
+    }
+  ],
+  "recommended_experiments": [
+    {
+      "action": "按平台账本与订单 CM3 对账后再验证折扣/成本 mix",
+      "approval": {
+        "approved_at": null,
+        "approved_by": null,
+        "status": "pending_review"
+      },
+      "budget_cap": "manual_review_required",
+      "budget_scale_allowed": true,
+      "cm3_impact": 60,
+      "completeness": {
+        "eligible_for_top3": true,
+        "missing_fields": []
+      },
+      "constraint_id": "CC-R-ECONOMICS",
+      "cost_efficiency": 70,
+      "design": "control/treatment or diagnostic cohort defined before launch",
+      "duration_days": 14,
+      "evidence_confidence": 80.17,
+      "experiment_id": "EXP-ECONOMICS-001",
+      "experiment_type": "reconciliation",
+      "guardrails": [
+        "cm3",
+        "refund_rate_value"
+      ],
+      "hypothesis_id": "H-CC-R-ECONOMICS",
+      "learning_value": 85,
+      "minimum_sample": "profile_threshold",
+      "owner": "growth_owner",
+      "primary_metric": "cm3",
+      "priority_score": 71.79,
+      "reversibility": 90,
+      "risk": "bounded and reversible",
+      "risk_reversibility": 90,
+      "scenario": {
+        "base": null,
+        "conservative": null,
+        "formula": "eligible_volume * expected_change * unit_contribution - incremental_cost",
+        "missing_variables": [
+          "eligible_volume",
+          "expected_change",
+          "unit_contribution",
+          "incremental_cost"
+        ],
+        "status": "not_monetized",
+        "upside": null
+      },
+      "score_breakdown": {
+        "cm3_impact": 60.0,
+        "cost_efficiency": 70.0,
+        "evidence_confidence": 80.17,
+        "learning_value": 85.0,
+        "risk_reversibility": 90.0,
+        "speed_to_signal": 70.0
+      },
+      "speed_to_signal": 70,
+      "stop_conditions": [
+        "guardrail breach",
+        "data quality regression"
+      ]
+    }
+  ],
+  "schema_version": "0.1",
+  "unknowns": [
+    "frequency"
+  ],
+  "what_not_to_do": [
+    "Platform ROAS justifies budget scale"
+  ]
+}
